@@ -1,0 +1,6 @@
+review_text,rating,sentiment,clean_review,emoji_count
+Product is amazing 😍,5,Positive,product is amazing ,1
+Very bad quality 😡,1,Negative,very bad quality ,1
+Average product,3,Negative,average product,0
+Loved it ❤️ totally worth,5,Positive,loved it  totally worth,1
+Waste of money 😠,1,Negative,waste of money ,1
